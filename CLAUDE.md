@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-This is a personal homepage and blog website for Daniel Mathews (dmathewwws.com). The site is built as a static website with a custom blog generation system that converts markdown files to HTML.
+This is a personal homepage and blog website for Josh Murphy (joshmurphy.com). Josh is a professor at Kwantlen Polytechnic University. The site is built as a static website with a custom blog generation system that converts markdown files to HTML.
 
 ## Architecture
 
@@ -21,9 +21,9 @@ The blog generator:
 4. Applies the blog template and outputs to root directory
 
 ### Site Structure
-- **Main page**: `index.html` - Homepage with profile and social links
+- **Main page**: `index.html` - Homepage with profile, bio, classes, and books
 - **Styling**: `style.css` (main), `blog-style.css` (blog-specific)
-- **Blog posts**: Generated HTML files in root (e.g., `should-i-rebuild-my-app-on-blueskys-at-protocol.html`)
+- **Blog posts**: Generated HTML files in root directory
 - **Assets**: `public/` directory contains favicons and manifest
 
 ## Common Commands
@@ -42,11 +42,11 @@ This converts all markdown files in `blogs-drafts/` to HTML blog posts in the ro
    title: "Your Blog Title"
    date: "2024-01-01"
    description: "Brief description"
-   author: "Daniel Mathews"
+   author: "Josh Murphy"
    author_image: "URL to author image"
-   author_url: "https://bsky.app/profile/dmathewwws.com"
+   author_url: "https://joshmurphy.com"
    ---
-   
+
    Your blog content here...
    ```
 2. Run the blog generator from the `src` directory
@@ -59,7 +59,7 @@ npm install
 
 ## Key Technical Details
 
-- The site uses Glitch-style CSS with CSS variables for theming
+- The site uses CSS variables for theming (academic palette: off-white, navy, muted gold)
 - External links in blog posts automatically get `target="_blank"` and `rel="noopener noreferrer"`
 - Blog URLs are generated from slugified titles
 - The generator removes duplicate H1 titles (uses frontmatter title instead)

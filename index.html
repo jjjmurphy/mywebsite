@@ -1,248 +1,516 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <!-- 
-      This is an HTML comment
-      You can write text in a comment and the content won't be visible in the page
-    -->
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="public/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="public/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="public/favicon-16x16.png">
-    <link rel="manifest" href="public/site.webmanifest">
-    <link rel="shortcut icon" href="public/favicon.ico">
-
-    <!-- SEO Meta Tags -->
-    <title>Daniel Mathews - Indie Developer</title>
-    <meta name="description" content="I enjoy telling stories and building things. Founder of Taddy Podcast API, Taddy INK, Inkverse, Antler Browser, and more.">
-    <meta name="author" content="Daniel Mathews">
-    <link rel="canonical" href="https://dmathewwws.com/">
-    <link rel="dns-prefetch" href="https://ax0.taddy.org">
-
-    <!-- Open Graph / Facebook -->
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://dmathewwws.com/">
-    <meta property="og:title" content="Daniel Mathews - Indie Developer">
-    <meta property="og:description" content="I enjoy telling stories and building things. Founder of Taddy Podcast API, Taddy INK, Inkverse, Antler Browser, and more.">
-    <meta property="og:image" content="https://ax0.taddy.org/dmathewwws/daniel-profile-pic.jpg">
-    <meta property="og:site_name" content="Daniel Mathews - dmathewwws.com">
-
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://dmathewwws.com/">
-    <meta property="twitter:title" content="Daniel Mathews - Indie Developer">
-    <meta property="twitter:description" content="I enjoy telling stories and building things. Founder of Taddy Podcast API, Taddy INK, Inkverse, Antler Browser, and more.">
-    <meta property="twitter:image" content="https://ax0.taddy.org/dmathewwws/daniel-profile-pic.jpg">
-
-    <!-- RSS Feed -->
-    <link rel="alternate" type="application/rss+xml" title="Daniel Mathews Blog" href="https://dmathewwws.com/feed.xml" />
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- The website stylesheet -->
-    <link rel="stylesheet" href="style.css" />
-
-    <!-- The website JavaScript file -->
-    <script src="src/script.js" defer></script>
-  </head>
-  <body>
-    <!--
-      The body includes the content you see in the page
-      Each element is defined using tags, like this <div></div>
-      The attributes like class="wrapper" let us style elements in the CSS
-    -->
-    <div class="wrapper">
-      <div class="content" role="main">
-        <img
-          src="https://ax0.taddy.org/dmathewwws/daniel-profile-pic.jpg"
-          class="profile-pic"
-          alt="Editor illustration"
-          title="Click the image!"
+        <!-- Favicon -->
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="public/apple-touch-icon.png"
         />
-        <h1 class="title">Danny Mathews</h1>
-        <h3 class="subtitle">I enjoy telling stories and building things.</h3>
-        <!-- Add social icons -->
-        <div class="social-icons">
-          <a href="https://bsky.app/profile/dmathewwws.com" target="_blank" rel="noopener noreferrer">
-            <svg class="social-profile-icon" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none">
-              <path fill="currentColor" d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565C.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479c.815 2.736 3.713 3.66 6.383 3.364q.204-.03.415-.056q-.207.033-.415.056c-3.912.58-7.387 2.005-2.83 7.078c5.013 5.19 6.87-1.113 7.823-4.308c.953 3.195 2.05 9.271 7.733 4.308c4.267-4.308 1.172-6.498-2.74-7.078a9 9 0 0 1-.415-.056q.21.026.415.056c2.67.297 5.568-.628 6.383-3.364c.246-.828.624-5.79.624-6.478c0-.69-.139-1.861-.902-2.206c-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8"/>
-            </svg>
-          </a>
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="32x32"
+            href="public/favicon-32x32.png"
+        />
+        <link
+            rel="icon"
+            type="image/png"
+            sizes="16x16"
+            href="public/favicon-16x16.png"
+        />
+        <link rel="manifest" href="public/site.webmanifest" />
+        <link rel="shortcut icon" href="public/favicon.ico" />
 
-          <a href="https://www.instagram.com/dmathewwws" target="_blank" rel="noopener noreferrer">
-            <svg class="social-profile-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" fill="currentColor"/>
-            </svg>
-          </a>
-          
-          <a href="https://github.com/dmathewwws" target="_blank" rel="noopener noreferrer">
-            <svg class="social-profile-icon" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path fill-rule="evenodd" clip-rule="evenodd" d="M10.026 0C4.517 0 0.052002 4.465 0.052002 9.974C0.052002 14.38 2.909 18.119 6.873 19.439C7.372 19.529 7.552 19.222 7.552 18.958C7.552 18.721 7.544 18.093 7.541 17.262C4.766 17.864 4.18 15.924 4.18 15.924C3.728 14.772 3.073 14.465 3.073 14.465C2.168 13.846 3.142 13.86 3.142 13.86C4.144 13.93 4.669 14.888 4.669 14.888C5.559 16.412 7.005 15.972 7.571 15.717C7.662 15.072 7.922 14.632 8.206 14.383C5.992 14.132 3.664 13.276 3.664 9.453C3.664 8.366 4.053 7.474 4.688 6.778C4.587 6.525 4.242 5.51 4.787 4.138C4.787 4.138 5.624 3.869 7.529 5.159C8.327 4.938 9.178 4.827 10.025 4.823C10.874 4.827 11.726 4.938 12.521 5.159C14.427 3.868 15.263 4.138 15.263 4.138C15.808 5.51 15.466 6.525 15.362 6.778C16.002 7.474 16.386 8.365 16.386 9.453C16.386 13.286 14.056 14.128 11.834 14.375C12.189 14.683 12.509 15.291 12.509 16.221C12.509 17.555 12.497 18.631 12.497 18.958C12.497 19.225 12.675 19.535 13.184 19.437C17.146 18.115 20 14.379 20 9.974C20 4.465 15.535 0 10.026 0Z" fill="currentColor"/>
-            </svg>
-          </a>
+        <!-- SEO Meta Tags -->
+        <title>Dr. Josh Murphy - KPU Criminology Instructor</title>
+        <meta
+            name="description"
+            content="Dr. Josh Murphy is an instructor of criminology at Kwantlen Polytechnic University."
+        />
+        <meta name="author" content="Josh Murphy" />
+        <link rel="canonical" href="https://joshmurphy.com/" />
 
-          <a href="https://www.linkedin.com/in/dannylmathews" target="_blank" rel="noopener noreferrer">
-            <svg class="social-profile-icon" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M19 3C19.5304 3 20.0391 3.21071 20.4142 3.58579C20.7893 3.96086 21 4.46957 21 5V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H19ZM18.5 18.5V13.2C18.5 12.3354 18.1565 11.5062 17.5452 10.8948C16.9338 10.2835 16.1046 9.94 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17C14.6813 12.17 15.0374 12.3175 15.2999 12.5801C15.5625 12.8426 15.71 13.1987 15.71 13.57V18.5H18.5ZM6.88 8.56C7.32556 8.56 7.75288 8.383 8.06794 8.06794C8.383 7.75288 8.56 7.32556 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19C6.43178 5.19 6.00193 5.36805 5.68499 5.68499C5.36805 6.00193 5.19 6.43178 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56ZM8.27 18.5V10.13H5.5V18.5H8.27Z" fill="currentColor"/>
-            </svg>
-          </a>
-          
-          <a href="mailto:dannyl.mathews@gmail.com">
-            <svg class="social-profile-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M3 3H21C21.2652 3 21.5196 3.10536 21.7071 3.29289C21.8946 3.48043 22 3.73478 22 4V20C22 20.2652 21.8946 20.5196 21.7071 20.7071C21.5196 20.8946 21.2652 21 21 21H3C2.73478 21 2.48043 20.8946 2.29289 20.7071C2.10536 20.5196 2 20.2652 2 20V4C2 3.73478 2.10536 3.48043 2.29289 3.29289C2.48043 3.10536 2.73478 3 3 3ZM12.06 11.683L5.648 6.238L4.353 7.762L12.073 14.317L19.654 7.757L18.346 6.244L12.061 11.683H12.06Z" fill="currentColor"/>
-            </svg>
-          </a>
+        <!-- Open Graph / Facebook -->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://joshmurphy.com/" />
+        <meta
+            property="og:title"
+            content="Dr. Josh Murphy - KPU Criminology Instructor"
+        />
+        <meta
+            property="og:description"
+            content="Dr. Josh Murphy is an instructor of criminology at Kwantlen Polytechnic University."
+        />
+        <meta property="og:site_name" content="Josh Murphy - joshmurphy.com" />
+
+        <!-- Twitter -->
+        <meta property="twitter:card" content="summary" />
+        <meta property="twitter:url" content="https://joshmurphy.com/" />
+        <meta
+            property="twitter:title"
+            content="Dr. Josh Murphy - KPU Criminology Instructor"
+        />
+        <meta
+            property="twitter:description"
+            content="Dr. Josh Murphy is an instructor of criminology at Kwantlen Polytechnic University."
+        />
+
+        <!-- RSS Feed -->
+        <!-- <link rel="alternate" type="application/rss+xml" title="Josh Murphy Blog" href="https://joshmurphy.com/feed.xml" /> -->
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- The website stylesheet -->
+        <link rel="stylesheet" href="style.css" />
+
+        <!-- The website JavaScript file -->
+        <script src="src/script.js" defer></script>
+    </head>
+    <body>
+        <div class="wrapper">
+            <div class="content" role="main">
+                <img
+                    src="public/55b16cef-1098-4ca6-bd41-d2a37cfa63cf.JPG"
+                    class="profile-pic"
+                    alt="Josh Murphy"
+                    title="Josh Murphy"
+                />
+                <h1 class="title">Dr. Josh Murphy</h1>
+                <h3 class="subtitle">
+                    Researcher, Consultant, and Criminology Instructor at Kwantlen Polytechnic University
+                </h3>
+                <div class="about-section">
+                    <h2>About</h2>
+                    <p>
+                        Dr. Joshua J. Murphy is a Professor of Criminology in
+                        the Department of Criminology at Kwantlen Polytechnic
+                        University in Surrey, BC. He received his PhD from Simon
+                        Fraser University in 2022. His PhD focused on Canadian
+                        police leadership succession and succession planning.
+                        Dr. Murphy has participated in a plethora of
+                        police-related research projects in a variety of roles,
+                        including team lead, field research coordinator, and
+                        field researcher. Through his extensive applied research
+                        across multiple police agencies, Dr. Murphy has
+                        developed strong expertise in frontline patrol
+                        operations and deployment, police executive leadership,
+                        and organizational culture and dynamics. His work has
+                        provided him with a nuanced understanding of how
+                        policing strategies are implemented in practice and how
+                        leadership and structure shape service delivery.
+                    </p>
+                </div>
+
+                <div class="classes-section">
+                    <h2>Teaching</h2>
+                    <p>
+                        Josh Murphy is a professor at Kwantlen Polytechnic
+                        University (KPU) in British Columbia, Canada. His
+                        teaching and research interests are focused on policing and public safety.
+                    </p>
+                    <ul>
+                        <li>
+                            <span class="course-code">CRIM 1101</span> -
+                            <span class="course-name"
+                                >Introduction to the Canadian Criminal Justice
+                                System</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 1100</span> -
+                            <span class="course-name"
+                                >Introduction to Criminology</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 2331</span> -
+                            <span class="course-name"
+                                >Sociological Explanations of Criminal Behaviour</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 2211</span> -
+                            <span class="course-name"
+                                >Introduction to Canadian Policing</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 2355</span> -
+                            <span class="course-name"
+                                >Police Misconduct and Accountability</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 3211</span> -
+                            <span class="course-name">Community Policing</span>
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 3100</span> -
+                            <span class="course-name"
+                                >Advanced Theories of Crime and Community</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-code">CRIM 3104</span> -
+                            <span class="course-name">Qualitative Research Methods</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="classes-section">
+                    <h2>Research Interests</h2>
+                    <ul>
+                        <li>
+                            <span class="course-name"
+                                >Police Leadership Development and Succession Planning 
+                                </span
+                            >
+                        </li>
+                        <li>
+                                <span class="course-name"
+                                >Police Misconduct and Accountability</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-name"
+                                >Police Use of Force</span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-name"
+                                >Operational Policing and Patrol Deployment </span
+                            >
+                        </li>
+                        <li>
+                            <span class="course-name"
+                                >Police Staffing and Resourcing</span
+                            >
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="books-section">
+                    <h2>Books</h2>
+                    <ul>
+                        <li>
+                            <a
+                                class="book-card"
+                                href="https://emond.ca/store/books/canadian-police-work-6th-edition?utm_medium=social&amp;utm_source=zohosocial&amp;utm_campaign=bc_cpw06&amp;utm_content=na"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <img
+                                    src="public/canadian-police-work-6th-edition.jpg"
+                                    alt="Canadian Police Work, 6th Edition cover"
+                                    class="book-cover"
+                                />
+                                <div class="book-info">
+                                    <span class="book-title"
+                                        >Canadian Police Work, 6th Edition</span
+                                    >
+                                    <span class="book-detail"
+                                        >Emond Publishing, 2026</span
+                                    >
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="consulting-section">
+                    <div class="consulting-section-header">
+                        <h2>Recent Consulting Work</h2>
+                        <p class="consulting-section-range">2017-Present</p>
+                    </div>
+                    <ul>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >The Economics of Policing: Modules for
+                                    Training and Dialogue</span
+                                >
+                                <span class="report-client"
+                                    >Canadian Police Association</span
+                                >
+                                <span class="report-status status-in-progress"
+                                    >In progress</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2026</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Organizational Review of the Saanich
+                                    (BC) Police Department</span
+                                >
+                                <span class="report-client"
+                                    >Saanich Police Board and Saanich Police
+                                    Department</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2026</span>
+                                <span class="report-role">Team Lead</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Body-Worn Camera Policy Review</span
+                                >
+                                <span class="report-client"
+                                    >Client not specified</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2024</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Restructuring the Delivery of Police
+                                    Services in BC: Regionalization</span
+                                >
+                                <span class="report-client"
+                                    >BC Association of Municipal Chiefs of
+                                    Police</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2024</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Resource Review of the Prince George RCMP Detachment</span
+                                >
+                                <span class="report-client">City of Prince George</span>
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2022</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >The Mental Health and Wellbeing of Sworn
+                                    Officers and Civilians in the Victoria,
+                                    British Columbia Police Department: Current
+                                    Issues and a Way Forward</span
+                                >
+                                <span class="report-client"
+                                    >Victoria City Police Union and Victoria
+                                    Police Department</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2021</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Evaluation of the Metro Vancouver Transit
+                                    Police Service Delivery Model</span
+                                >
+                                <span class="report-client"
+                                    >Metro Vancouver Transit Police</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2020</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Kelowna RCMP and Police Services Resource
+                                    Review</span
+                                >
+                                <span class="report-client"
+                                    >City of Kelowna</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2019</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Vancouver Police Board Street Check
+                                    Review</span
+                                >
+                                <span class="report-client"
+                                    >Vancouver Police Board</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2019</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >JIBC Police Academy Recruit Curriculum
+                                    Evaluation</span
+                                >
+                                <span class="report-client"
+                                    >Policing and Security Branch, Ministry of
+                                    Public Safety and Solicitor General</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2019</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >The City of Edmonton Street Checks Policy
+                                    &amp; Practice Review</span
+                                >
+                                <span class="report-client"
+                                    >Edmonton Police Commission</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2018</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="report-main">
+                                <span class="report-title"
+                                    >Vancouver Police Operational Review</span
+                                >
+                                <span class="report-client"
+                                    >Vancouver Police Department</span
+                                >
+                            </div>
+                            <div class="report-meta">
+                                <span class="report-date">2017</span>
+                                <span class="report-role">Co-Author</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="presentations-section">
+                    <h2>Presented Papers and Keynote Presentations</h2>
+                    <ul>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >Looking Inside the Building: A Focus on the Dynamics of Police Leadership in Canadian Police Services.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Webinar for members of the Canadian Association of Police Governance (CAPG), February 2026</span
+                                >
+                            </div>
+                            <div class="presentation-date">2026</div>
+                        </li>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >Taking the Reins: An Exploratory Study of Police Leadership Succession and Succession Planning in Canada.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Leadership in Policing: A Shared Perspective conference (CAPG and CPA), November 2023</span
+                                >
+                            </div>
+                            <div class="presentation-date">2023</div>
+                        </li>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >Vancouver Police Board Street Check Review.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Annual meeting of the American Society of Criminology, San Francisco, November 2019</span
+                                >
+                            </div>
+                            <div class="presentation-date">2019</div>
+                        </li>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >Off the Rails: The Use of Time and Task Analysis to Study the Metro Vancouver Transit Police.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Annual meeting of the American Society of Criminology, New Orleans, November 2016</span
+                                >
+                            </div>
+                            <div class="presentation-date">2016</div>
+                        </li>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >They Don't Teach You That in a Method's Text: Conducting Field Research with Police.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Annual meeting of the Western Society of Criminology, Vancouver, British Columbia, February 2016</span
+                                >
+                            </div>
+                            <div class="presentation-date">2016</div>
+                        </li>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >Back from the Abyss: The State of Police Research in Canada.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Annual meeting of the American Society of Criminology, Washington, D.C., November 2015</span
+                                >
+                            </div>
+                            <div class="presentation-date">2015</div>
+                        </li>
+                        <li>
+                            <div class="presentation-main">
+                                <span class="presentation-title"
+                                    >A Safe Journey? Exploring User's Perceptions of Safety on British Columbia's Skytrain Through the Use of Student-Administered Surveys.</span
+                                >
+                                <span class="presentation-audience"
+                                    >Annual meeting of the American Society of Criminology, San Francisco, November 2014</span
+                                >
+                            </div>
+                            <div class="presentation-date">2014</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="contact-section">
+                    <h2>Contact me</h2>
+                    <p>
+                        <a href="mailto:joshua.murphy1@kpu.ca"
+                            >joshua.murphy1@kpu.ca</a>
+                    </p>
+                </div>
+            </div>
         </div>
-        <!-- <div class="link-div"> -->
-        <div class="apps-section">
-          <h2>My Apps</h2>
-          <ul class="link-list">
-            <li>
-              <a href="https://taddy.org/developers" target="_blank">
-                <img src="https://ax0.taddy.org/dmathewwws/taddy-for-developers.png" alt="Taddy For Developers thumbnail">
-                <span><strong>Taddy Podcast API</strong> - A directory of 4 million podcasts and an easy to use API to help you build a podcast app.</span>
-              </a>
-            </li>
-            <li>
-              <a href="https://taddy.org" target="_blank">
-                <img src="https://ax0.taddy.org/dmathewwws/taddyink.png" alt="Taddy Inkverse thumbnail">
-                <span><strong>Taddy INK</strong> - A tool for comic creators to distribute their comics to multiple comics apps + earn money via Patreon.</span>
-              </a>
-            </li>
-            <li class="inkverse-card">
-              <a href="https://inkverse.co" target="_blank">
-                <img src="https://ax0.taddy.org/dmathewwws/inkverse.jpg" alt="Inkverse thumbnail">
-                <span><strong>Inkverse</strong> - A webtoons app to discover the best indie webtoons.</span>
-              </a>
-              <span class="cofounder-note">
-                Are you interested in webtoons/webcomics and care about building an indie-friendly comics platform? I'm looking for a non-technical cofounder for Inkverse and would love to <a href="mailto:dannyl.mathews@gmail.com">chat with you</a>.
-              </span>
-            </li>
-            <li>
-              <a href="https://podyssey.fm" target="_blank">
-                <img src="https://ax0.taddy.org/dmathewwws/podyssey.png" alt="Podyssey thumbnail">
-                <span><strong>Podyssey </strong>(Acquired) - Goodreads for podcasts.</span>
-              </a>
-            </li>
-          </ul>
-        </div>
-        <!-- </div> -->
-
-        <div class="instructions">
-          <h2>My Recent Posts</h2>
-          <ul class="post-list">
-            <li>
-              <a href="./local-first-mini-apps-specification.html">
-                <img src="https://ax0.taddy.org/dmathewwws/antler-rect.jpg" alt="Antler Browser blog post thumbnail">
-                <div>
-                  <span><strong>Antler Browser</strong> - Can we build WeChat Mini Apps using open web standards?</span>
-                  <br>
-                  <span class="post-date">December 2, 2025</span>
-                </div>
-              </a>
-            </li>
-          </ul>
-          <ul class="post-list youtube-video">
-            <li>
-              <a href="https://www.youtube.com/watch?v=7ZkMo4x0pLk&t=6s" target="_blank" rel="noopener noreferrer">
-                <div class="video-icon-wrapper">
-                  <img src="https://ax0.taddy.org/dmathewwws/rank-inkverse.jpg" alt="Ranking Inkverse as a Comic Platform blog post thumbnail">
-                  <div class="video-icon">
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M8 5v14l11-7z"/>
-                    </svg>
-                  </div>
-                </div>
-                <div>
-                  <span><strong>Ranking Inkverse as a Comic Platform</strong> - I put my own comic app, Inkverse, to the test and compare it to other comic platforms.</span>
-                  <br>
-                  <span class="post-date">July 15, 2025</span>
-                </div>
-              </a>
-            </li>
-          </ul>
-          <ul class="post-list youtube-video">
-            <li>
-              <a href="https://www.youtube.com/watch?v=FDt5gpTBdFQ" target="_blank" rel="noopener noreferrer">
-                <div class="video-icon-wrapper">
-                  <img src="https://ax0.taddy.org/dmathewwws/12-improvements-webtoon-platforms.jpg" alt="12 things every webtoon app is missing blog post thumbnail">
-                  <div class="video-icon">
-                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M8 5v14l11-7z"/>
-                    </svg>
-                  </div>
-                </div>
-                <div>
-                  <span><strong>12 things webtoons apps are missing</strong> - I break down 12 changes I would make to current comic platforms to make them better for both creators and fans.</span>
-                  <br>
-                  <span class="post-date">July 15, 2025</span>
-                </div>
-              </a>
-            </li>
-          </ul>
-          <ul class="post-list">
-            <li>
-              <a href="./should-i-rebuild-my-app-on-blueskys-at-protocol.html">
-                <img src="https://ax0.taddy.org/dmathewwws/bluesky-rect.jpg" alt="Bluesky blog post thumbnail">
-                <div>
-                  <span><strong>Building on the AT Protocol</strong> - I go through the pros & cons of rebuilding my app on Bluesky's AT Protocol.</span>
-                  <br>
-                  <span class="post-date">December 4, 2024</span>
-                </div>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="meetups-section">
-        <h2>Local Meetups</h2>
-        <ul class="meetup-list">
-          <li>
-            <a href="https://dwebyvr.org" target="_blank">
-              <img src="https://ax0.taddy.org/dmathewwws/dwebyvr-1.jpg" alt="DWebYVR thumbnail">
-              <span><strong>DWebYVR</strong> - People that care about building tech that is not controlled by a few big companies (a decentralized web)</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://z-space.ca" target="_blank">
-              <img src="https://ax0.taddy.org/dmathewwws/zspace-1.jpg" alt="ZSpace thumbnail">
-              <span><strong>ZSpace</strong> - My local coworking space</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://luma.com/atelier.place" target="_blank">
-              <img src="https://ax0.taddy.org/dmathewwws/atelier.avif" alt="Atelier thumbnail">
-              <span><strong>Atelier</strong> - Ambitious people who love to make things (art, music, writing, tech, etc)</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://luma.com/novus" target="_blank">
-              <img src="https://ax0.taddy.org/dmathewwws/novus.avif" alt="Novus thumbnail">
-              <span><strong>Novus</strong> - Hackers meetup</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- <div class="newsletter-section">
-      <h2>Subscribe to my <a class="newsletter-link" href="https://taddyink.eo.page/x2tdd" target="_blank" rel="noopener noreferrer">newsletter</a></h2>
-      <p>I only send ~5 emails a year</p>
-    </div> -->
-
-    <!-- The footer holds our remix button — you can keep or delete it ✂ -->
-    <footer class="footer">
-      <div class="hosted-on">
-        <p>Fork this on <a href="https://github.com/dmathewwws/homepage" target="_blank">GitHub</a></p>
-      </div>
-    </footer>
-  </body>
+    </body>
 </html>

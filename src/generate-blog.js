@@ -20,7 +20,7 @@ const oldLinkRenderer = renderer.link.bind(renderer);
 
 // Override the link renderer
 renderer.link = function(href, title, text) {
-  const isExternal = (href.startsWith('http://') || href.startsWith('https://')) && !href.includes('dmathewwws.com');
+  const isExternal = (href.startsWith('http://') || href.startsWith('https://')) && !href.includes('joshmurphy.com');
   
   // Check if this is an external link
   if (isExternal) {
@@ -75,9 +75,9 @@ function escapeXml(text) {
 
 // Generate RSS feed from blog posts
 function generateRSSFeed(blogPosts) {
-  const siteUrl = 'https://dmathewwws.com';
-  const feedTitle = 'Daniel Mathews Blog';
-  const feedDescription = 'Thoughts on building apps, indie development, and the decentralized web.';
+  const siteUrl = 'https://joshmurphy.com';
+  const feedTitle = 'Josh Murphy Blog';
+  const feedDescription = 'Thoughts and writing by Josh Murphy.';
 
   const items = blogPosts.map(post => `    <item>
       <title>${escapeXml(post.title)}</title>
@@ -85,7 +85,7 @@ function generateRSSFeed(blogPosts) {
       <description>${escapeXml(post.description)}</description>
       <pubDate>${formatRFC822Date(post.date)}</pubDate>
       <guid isPermaLink="true">${siteUrl}/${post.slug}</guid>
-      <author>dannyl.mathews@gmail.com (${escapeXml(post.author)})</author>
+      <author>josh@joshmurphy.com (${escapeXml(post.author)})</author>
     </item>`).join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>

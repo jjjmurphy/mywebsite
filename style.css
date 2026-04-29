@@ -1,25 +1,13 @@
 /******************************************************************************
-START Glitch hello-app default styles
-
-The styles in this section do some minimal CSS resets, set default fonts and 
-colors, and handle the layout for our footer and "Remix on Glitch" button. If
-you're new to CSS they may seem a little complicated, but you can scroll down
-to this section's matching END comment to see page-specific styles.
+START default styles
 ******************************************************************************/
-
-
-/* 
-  The style rules specify elements by type and by attributes such as class and ID
-  Each section indicates an element or elements, then lists the style properties to apply
-  See if you can cross-reference the rules in this file with the elements in index.html
-*/
 
 /* Our default values set as CSS variables */
 :root {
-  --color-bg: #69F7BE;
-  --color-text-main: #000000;
-  --color-text-header: #2800FF;
-  --color-primary: #FFFF00;
+  --color-bg: #87CEEB;
+  --color-text-main: #2D2D2D;
+  --color-text-header: #1B3A4B;
+  --color-accent: #C1A265;
   --wrapper-height: 87vh;
   --image-max-width: 250px;
   --image-margin: 3rem;
@@ -36,33 +24,9 @@ to this section's matching END comment to see page-specific styles.
 }
 
 body {
-  background: fixed linear-gradient(0deg, var(--color-bg), #FFFFFF);
-}
-
-/* Our remix on glitch button */
-.btn--remix {
+  background: var(--color-bg);
   font-family: var(--font-family);
-  padding: 0.75rem 1rem;
-  font-size: 1rem;
-  line-height: 1rem;
-  font-weight: 500;
-  height: 2.75rem;
-  align-items: center;
-  cursor: pointer;
-  background: #FFFFFF;
-  border: 1px solid #000000;
-  box-sizing: border-box;
-  border-radius: 4px;
-  text-decoration: none;
-  color: #000;
-  white-space: nowrap;
-  margin-left: auto;
-}
-.btn--remix img {
-  margin-right: 0.5rem;
-}
-.btn--remix:hover {
-  background-color: #D0FFF1;
+  color: var(--color-text-main);
 }
 
 /* Navigation grid */
@@ -75,24 +39,9 @@ body {
   width: 100%;
 }
 
-/* Make this rule more specific to override the yellow background */
-.footer .social-icons .social-profile-icon:hover {
-  background: none;
-  opacity: 1;
-}
-
-.footer .social-icons .social-profile-icon:hover path {
-  fill: #1a2137; /* Darker version of the original color */
-}
-
 /******************************************************************************
-END Glitch hello-app default styles
+END default styles
 ******************************************************************************/
-
-body {
-  font-family: var(--font-family);
-  background-color: var(--color-bg);
-}
 
 /* Page structure */
 .wrapper {
@@ -106,6 +55,8 @@ body {
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  max-width: 800px;
+  width: 100%;
 }
 
 /* Add this new rule to override center alignment for h2 */
@@ -133,7 +84,9 @@ body {
   font-size: 20px;
   line-height: 105%;
   text-align: center;
+  color: var(--color-text-main);
 }
+
 /* Subheading */
 h2 {
   color: var(--color-text-header);
@@ -151,9 +104,10 @@ h2 {
 
 /* Very light scaling for our illustration */
 .profile-pic {
-  max-width: 100%;
-  max-height: var(--image-max-width);
+  width: min(100%, var(--image-max-width));
+  aspect-ratio: 1 / 1;
   margin-top: var(--image-margin);
+  object-fit: cover;
   border-radius: 50%;
 }
 
@@ -162,105 +116,249 @@ h2 {
   transform: translateY(5px);
 }
 
-/* Apps Section */
-.apps-section {
-  margin: 0 1rem auto 0;
-}
-
-/* Instructions */
-.instructions {
-  margin: 1rem 1rem auto 0;
-}
-
-/* Meetups Section */
-.meetups-section {
-  margin: 0 1rem auto 0;
-}
-
-.social-icons {
-  display: flex;
-  gap: 1.5rem;
-  margin-top: 1rem;
-  justify-content: center;
-}
-
-.social-icons a {
-  background: transparent !important;
-  display: flex;  /* This helps center the icon */
-  align-items: center;
-}
-
-.social-icons a:hover {
-  background: transparent !important;
-}
-
-.social-profile-icon {
-  width: 24px;
-  height: 24px;
-  color: #2E3A59;
-  opacity: 0.8;
-  transition: all 0.2s ease-in-out;  /* Smooth transition for hover effects */
-}
-
-.social-profile-icon:hover {
-  color: #1a2137;
-  opacity: 1;
-  transform: scale(1.1);  /* Slightly increase size on hover */
-}
-
-.link-list {
-  list-style: none;
-  margin: 0 auto;
-  padding: 0;
+/* About Section */
+.about-section {
+  margin: 2rem 0;
   width: 100%;
   max-width: 800px;
 }
 
-.link-list li {
-  margin-bottom: 1rem;
+.about-section p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--color-text-main);
 }
 
-.link-list a {
+/* Classes Section */
+.classes-section {
+  margin: 1rem 0;
+  width: 100%;
+  max-width: 800px;
+}
+
+.classes-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.classes-section li {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.classes-section .course-code {
+  font-weight: 600;
+  color: var(--color-text-header);
+}
+
+.classes-section .course-name {
+  color: var(--color-text-main);
+}
+
+/* Consulting Section */
+.consulting-section {
+  margin: 1rem 0;
+  width: 100%;
+  max-width: 800px;
+}
+
+.consulting-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.consulting-section-header h2 {
+  margin: 0;
+}
+
+.consulting-section-range {
+  margin: 0;
+  color: var(--color-text-main);
+  font-size: 0.95rem;
+}
+
+.consulting-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.consulting-section li {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: rgba(255, 255, 255, 0.9);
+  line-height: 1.7;
+}
+
+.consulting-section .report-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+}
+
+.consulting-section .report-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--color-text-main);
+}
+
+.consulting-section .report-title {
+  font-weight: 600;
+  color: var(--color-text-header);
+}
+
+.consulting-section .report-client {
+  color: var(--color-text-main);
+}
+
+.consulting-section .report-status {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.15rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+}
+
+.consulting-section .status-done {
+  background-color: var(--color-accent);
+  color: #fff;
+}
+
+.consulting-section .status-in-progress {
+  background-color: rgba(0, 0, 0, 0.05);
+  color: var(--color-text-main);
+  border-color: rgba(0, 0, 0, 0.12);
+}
+
+/* Presentations Section */
+.presentations-section {
+  margin: 1rem 0;
+  width: 100%;
+  max-width: 800px;
+}
+
+.presentations-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.presentations-section li {
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: rgba(255, 255, 255, 0.9);
+  line-height: 1.5;
+}
+
+.presentations-section .presentation-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 0.75rem;
+}
+
+.presentations-section .presentation-title {
+  font-weight: 600;
+  color: var(--color-text-header);
+}
+
+.presentations-section .presentation-audience {
+  color: var(--color-text-main);
+}
+
+.presentations-section .presentation-date {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--color-text-main);
+}
+
+/* Books Section */
+.books-section {
+  margin: 1rem 0 2rem 0;
+  width: 100%;
+  max-width: 800px;
+}
+
+.books-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.books-section li {
+  margin-bottom: 0.75rem;
+}
+
+.books-section .book-card {
   display: flex;
   align-items: center;
+  gap: 1rem;
   padding: 1rem;
   border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background-color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
-  transition: all 0.2s ease;  /* Changed to affect all properties */
-  border: 1px solid rgba(0, 0, 0, 0.1);  /* Added subtle border */
-  background-color: rgba(255, 255, 255, 0.5);  /* Added slight background */
+  color: inherit;
 }
 
-.link-list a:hover,
-.link-list a:active {  /* Added active state for touch */
-  background-color: rgba(0, 0, 0, 0.05);
-  transform: translateY(1px);  /* Slight push effect */
-  border-color: rgba(0, 0, 0, 0.2);  /* Darker border on interaction */
-}
-
-.link-list img {
-  width: 48px;
-  height: 48px;
-  margin-right: 1rem;
+.books-section .book-cover {
+  width: 72px;
+  height: auto;
+  flex-shrink: 0;
   border-radius: 4px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-.link-list span {
-  color: #333;
-  font-size: 1rem;
+.books-section .book-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.books-section .book-title {
+  font-weight: 600;
+  color: var(--color-text-header);
+}
+
+.books-section .book-detail {
+  color: var(--color-text-main);
+  font-size: 0.95rem;
+}
+
+/* Contact Section */
+.contact-section {
+  width: 100%;
+  text-align: center;
+}
+
+.contact-section h2 {
+  align-self: center;
 }
 
 /* Links that open files in the editor */
 .fileopener {
   cursor: pointer;
   font-weight: bold;
-  border-bottom: 3px solid var(--color-primary);
-  color: var(--color-secondary);
+  border-bottom: 3px solid var(--color-accent);
+  color: var(--color-text-header);
   text-decoration: none;
 }
 
 .fileopener:hover {
-  border-bottom:3px solid var(--color-secondary);
+  border-bottom: 3px solid var(--color-text-header);
 }
 
 .hosted-on {
@@ -275,238 +373,10 @@ h2 {
 .hosted-on a {
   font-weight: bold;
   text-underline-offset: 0.3rem;
-}
-
-.post-list {
-  list-style: none;
-  margin: 0 auto;
-  padding: 0;
-  width: 100%;
-  max-width: 800px;
-}
-
-.post-list li {
-  margin-bottom: 1rem;
-}
-
-.post-list a {
-  display: flex;
-  align-items: center;
-  padding: 1rem;
-  border-radius: 8px;
-  text-decoration: none;
-  transition: all 0.2s ease;  /* Changed to affect all properties */
-  border: 1px solid rgba(0, 0, 0, 0.1);  /* Added subtle border */
-  background-color: rgba(255, 255, 255, 0.5);  /* Added slight background */
-}
-
-.post-list a:hover,
-.post-list a:active {  /* Added active state for touch */
-  background-color: rgba(0, 0, 0, 0.05);
-  transform: translateY(1px);  /* Slight push effect */
-  border-color: rgba(0, 0, 0, 0.2);  /* Darker border on interaction */
-}
-
-.post-list img {
-  width: 169px;  /* Increased width for rectangular shape */
-  height: 95px;  /* Kept original height */
-  margin-right: 1rem;
-  border-radius: 4px;
-  object-fit: cover;  /* Added to ensure images cover the area nicely */
-}
-
-.post-list span {
-  color: #333;
-  font-size: 1rem;
-}
-
-.post-list .post-date {
-  display: block;
-  color: #6b6b6b;
-  font-size: 0.9rem;
-  margin-top: 0.2rem;
-}
-
-
-/* YouTube video indicator styles */
-.post-list.youtube-video li {
-  position: relative;
-}
-
-.post-list.youtube-video .video-icon-wrapper {
-  position: relative;
-  display: inline-block;
-}
-
-.post-list.youtube-video .video-icon {
-  position: absolute;
-  bottom: 0px;
-  right: 8px;
-  width: 25px;
-  height: 20px;
-  background-color: rgba(255, 0, 0, 0.8);
-  border-radius: 4px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  pointer-events: none;
-}
-
-.post-list.youtube-video .video-icon svg {
-  width: 18px;
-  height: 18px;
-  fill: white;
-}
-
-@media screen and (max-width: 600px) {
-  .post-list a {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  .post-list img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16/9;
-    margin-right: 0;
-    margin-bottom: 0.75rem;
-  }
-
-  .post-list.youtube-video .video-icon {
-    right: 8px;
-    bottom: 12px;
-  }
-}
-
-/* [eo-block="powered-by"] {
-    display: none !important;
-} */
-
-.meetup-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  width: 100%;
-  max-width: 800px;
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1rem;
-}
-
-.meetup-list li {
-  display: flex;
-}
-
-.meetup-list a {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: 1.5rem 1rem;
-  border-radius: 8px;
-  text-decoration: none;
-  transition: all 0.2s ease;
-  border: 1px solid rgba(0, 0, 0, 0.1);
-  background-color: rgba(255, 255, 255, 0.5);
-  width: 100%;
-}
-
-.meetup-list a:hover,
-.meetup-list a:active {
-  background-color: rgba(0, 0, 0, 0.05);
-  transform: translateY(1px);
-  border-color: rgba(0, 0, 0, 0.2);
-}
-
-.meetup-list img {
-  width: 80px;
-  height: 80px;
-  margin-bottom: 0.75rem;
-  border-radius: 8px;
-  object-fit: cover;
-}
-
-.meetup-list span {
-  color: #333;
-  font-size: 0.9rem;
-  line-height: 1.4;
-}
-
-@media screen and (max-width: 600px) {
-  .meetup-list {
-    grid-template-columns: 1fr;
-  }
-}
-
-.newsletter-section {
-  text-align: center;
-  max-width: 600px;
-  margin: 0rem auto;
-}
-
-.newsletter-link {
   color: var(--color-text-header);
-  text-decoration: underline;
-  text-underline-offset: 0.3rem;
-  text-decoration-color: var(--color-text-header); /* Match initial text color */
-}
-
-.newsletter-link:hover {
-  text-decoration-color: var(--color-primary); /* Only underline changes to yellow */
 }
 
 /* Ensure proper bold rendering for strong elements */
 strong {
   font-weight: 600;
-}
-
-.inkverse-card {
-  padding: 1rem;
-  border-radius: 8px;
-  border: 1px solid rgba(0, 0, 0, 0.1);
-  background-color: rgba(255, 255, 255, 0.5);
-  transition: all 0.2s ease;
-}
-
-.inkverse-card:hover {
-  background-color: rgba(0, 0, 0, 0.05);
-  border-color: rgba(0, 0, 0, 0.2);
-}
-
-.inkverse-card > a {
-  padding: 0;
-  border: none;
-  background: none;
-  border-radius: 0;
-}
-
-.inkverse-card > a:hover,
-.inkverse-card > a:active {
-  background: none;
-  transform: none;
-  border-color: transparent;
-}
-
-.cofounder-note {
-  display: block;
-  font-size: 0.85rem;
-  color: #555;
-  margin-top: 0.75rem;
-  padding: 0.75rem 1rem;
-  margin-left: calc(48px + 1rem);
-  background: linear-gradient(135deg, rgba(255, 100, 150, 0.18), rgba(240, 80, 130, 0.10));
-  border-radius: 8px;
-  line-height: 1.5;
-}
-
-.cofounder-note a {
-  display: inline;
-  padding: 0;
-  border: none;
-  background: none;
-  border-radius: 0;
-  color: var(--color-text-header);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 0.2rem;
 }

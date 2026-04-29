@@ -1,16 +1,15 @@
-/* Blog post styling with subtle personality */
+/* Blog post styling */
 .blog-wrapper {
   max-width: 900px;
   margin: 0 auto;
   padding: 3rem 2rem;
   font-family: "Hanken Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif;
   line-height: 1.6;
-  color: #37352f;
+  color: #2D2D2D;
 }
 
-/* Add this new rule to override the body background for blog pages */
 body {
-  background: fixed linear-gradient(0deg, rgba(255,255,255,0.8) 20%, #FFFFFF 80%);
+  background: #87CEEB;
 }
 
 .blog-nav {
@@ -21,11 +20,11 @@ body {
 article + .blog-nav {
   margin-top: 3rem;
   padding-top: 2rem;
-  border-top: 1px solid rgba(105, 247, 190, 0.3);
+  border-top: 1px solid rgba(193, 162, 101, 0.3);
 }
 
 .back-home {
-  color: #2800FF;
+  color: #1B3A4B;
   text-decoration: none;
   font-size: 0.95rem;
   font-weight: 500;
@@ -35,14 +34,14 @@ article + .blog-nav {
 }
 
 .back-home:hover {
-  color: #1a00cc;
+  color: #C1A265;
   transform: translateX(-4px);
 }
 
 .blog-header {
   margin-bottom: 3rem;
   padding-bottom: 2rem;
-  border-bottom: 2px solid rgba(40, 0, 255, 0.1);
+  border-bottom: 2px solid rgba(27, 58, 75, 0.1);
 }
 
 .blog-header h1 {
@@ -51,7 +50,7 @@ article + .blog-nav {
   margin-bottom: 0.75rem;
   line-height: 1.2;
   letter-spacing: -0.02em;
-  color: #37352f;
+  color: #1B3A4B;
 }
 
 .blog-meta {
@@ -70,7 +69,7 @@ article + .blog-nav {
   margin-top: 3.5rem;
   margin-bottom: 1.25rem;
   font-weight: 600;
-  color: #37352f;
+  color: #1B3A4B;
   letter-spacing: -0.01em;
   position: relative;
   padding-top: 1rem;
@@ -83,7 +82,7 @@ article + .blog-nav {
   left: 0;
   width: 40px;
   height: 3px;
-  background: linear-gradient(90deg, #69F7BE, transparent);
+  background: linear-gradient(90deg, #C1A265, transparent);
   border-radius: 2px;
 }
 
@@ -92,7 +91,7 @@ article + .blog-nav {
   margin-top: 2.5rem;
   margin-bottom: 1rem;
   font-weight: 600;
-  color: #37352f;
+  color: #1B3A4B;
 }
 
 .blog-body p {
@@ -100,17 +99,17 @@ article + .blog-nav {
 }
 
 .blog-body a {
-  color: #2800FF;
+  color: #1B3A4B;
   text-decoration: underline;
   text-decoration-thickness: 1.5px;
   text-underline-offset: 3px;
-  text-decoration-color: rgba(40, 0, 255, 0.3);
+  text-decoration-color: rgba(27, 58, 75, 0.3);
   transition: all 0.2s ease;
 }
 
 .blog-body a:hover {
-  text-decoration-color: #2800FF;
-  background: rgba(105, 247, 190, 0.15);
+  text-decoration-color: #1B3A4B;
+  background: rgba(193, 162, 101, 0.15);
   border-radius: 2px;
   padding: 0 2px;
   margin: 0 -2px;
@@ -119,11 +118,11 @@ article + .blog-nav {
 .blog-body blockquote {
   margin: 2.5rem 0;
   padding: 1.25rem 1.5rem 1.25rem 1.5rem;
-  border-left: 4px solid #69F7BE;
-  background: linear-gradient(135deg, rgba(105, 247, 190, 0.08), rgba(255, 255, 255, 0.5));
+  border-left: 4px solid #C1A265;
+  background: linear-gradient(135deg, rgba(193, 162, 101, 0.08), rgba(255, 255, 255, 0.5));
   border-radius: 0 8px 8px 0;
   font-style: italic;
-  color: #37352f;
+  color: #2D2D2D;
   position: relative;
 }
 
@@ -133,7 +132,7 @@ article + .blog-nav {
   top: -10px;
   left: 10px;
   font-size: 3rem;
-  color: rgba(105, 247, 190, 0.4);
+  color: rgba(193, 162, 101, 0.4);
   font-family: Georgia, serif;
   line-height: 1;
 }
@@ -147,7 +146,7 @@ article + .blog-nav {
   font-size: 0.875rem;
   line-height: 1.6;
   margin: 2rem 0;
-  border: 1px solid rgba(40, 0, 255, 0.1);
+  border: 1px solid rgba(27, 58, 75, 0.1);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
@@ -155,7 +154,7 @@ article + .blog-nav {
   background: none;
   padding: 0;
   border: none;
-  color: #37352f;
+  color: #2D2D2D;
   font-size: inherit;
 }
 
@@ -166,7 +165,7 @@ article + .blog-nav {
   font-size: 0.875em;
   font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
   border: 1px solid rgba(0, 0, 0, 0.06);
-  color: #2800FF;
+  color: #1B3A4B;
 }
 
 .blog-body ul, .blog-body ol {
@@ -218,13 +217,13 @@ article + .blog-nav {
 }
 
 .author-info .author-name a {
-  color: #2800FF;
+  color: #1B3A4B;
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .author-info .author-name a:hover {
-  color: #1a00cc;
+  color: #C1A265;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -239,10 +238,10 @@ article + .blog-nav {
 .callout {
   margin: 2.5rem 0;
   padding: 1.5rem 1.5rem 1.5rem 1.25rem;
-  background: linear-gradient(135deg, rgba(40, 0, 255, 0.05), rgba(255, 255, 255, 0.9));
+  background: linear-gradient(135deg, rgba(27, 58, 75, 0.05), rgba(255, 255, 255, 0.9));
   border-radius: 8px;
-  border-left: 4px solid #2800FF;
-  box-shadow: 0 2px 8px rgba(40, 0, 255, 0.06);
+  border-left: 4px solid #1B3A4B;
+  box-shadow: 0 2px 8px rgba(27, 58, 75, 0.06);
 }
 
 .callout p:last-child {
@@ -253,10 +252,10 @@ article + .blog-nav {
 .blog-body aside {
   margin: 2.5rem 0;
   padding: 1.5rem;
-  background: linear-gradient(135deg, rgba(255, 255, 0, 0.1), rgba(255, 255, 255, 0.9));
+  background: linear-gradient(135deg, rgba(193, 162, 101, 0.1), rgba(255, 255, 255, 0.9));
   border-radius: 8px;
-  border-left: 4px solid #FFFF00;
-  box-shadow: 0 2px 8px rgba(255, 255, 0, 0.1);
+  border-left: 4px solid #C1A265;
+  box-shadow: 0 2px 8px rgba(193, 162, 101, 0.1);
 }
 
 .blog-body aside p:last-child {
@@ -301,4 +300,4 @@ article + .blog-nav {
   .blog-body blockquote {
     padding: 1rem 1rem 1rem 1.25rem;
   }
-} 
+}
